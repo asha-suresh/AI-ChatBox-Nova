@@ -1,0 +1,22 @@
+# build output and IDE files
+target/
+out/
+.idea/
+*.iml
+
+# secrets: never commit your API key
+secret.properties
+.env
+
+# uploaded documents and their embeddings (personal data)
+data/
+
+# local backups and stray files
+backup/
+/-d
+/-H
+/content
+/curl
+/messages
+/model
+/role
